@@ -19,9 +19,6 @@ public class Translator
 
     public string Fullname => $"{Name} {Surname}";
 
-
-
-
     public override string ToString() => $"{Id} {Fullname}";
 
     public Translator() { }

@@ -1,6 +1,6 @@
 ﻿namespace Lesson27_28.Models;
 
-[Serializable]
+// [Serializable]
 public class Car
 {
     public int Year { get; set; }
